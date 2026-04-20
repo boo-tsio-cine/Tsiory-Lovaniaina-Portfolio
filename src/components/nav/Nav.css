@@ -1,0 +1,121 @@
+*{
+    font-size: 100%;
+}
+
+nav{
+    background-color: black;
+    
+}
+
+.navfixed{
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+
+}
+
+@font-face {
+    font-family: "Bell";
+    src: url("/fonts/BELL.TTF") format("truetype");
+}
+
+@font-face {
+    font-family: "comic";
+    src: url("/fonts/BELLI.TTF") format("truetype");
+}
+/* @font-face {
+    font-family: "Bell";
+    src: url("/fonts/BELL.TTF") format("truetype");
+}
+@font-face {
+    font-family: "Bell";
+    src: url("/fonts/BELL.TTF") format("truetype");
+} */
+
+a{
+    text-decoration: none;
+    color: aqua;
+     font-family: "comic", sans-serif;
+     font-size: 1.5rem;
+}
+
+ul{
+    gap: 2rem;
+}
+
+.logon .linko{
+    text-decoration: none;
+    font-size: 2rem;
+    color: aqua;
+    
+}
+
+
+@media (max-width: 1020px){
+    nav{
+        font-size: 100%;
+    }
+
+    .linko{
+        font-size: 100%;
+    }
+
+    .nav-item{
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 768px){
+    nav{
+        padding: 0.5rem 1rem;
+    }
+
+    a{
+        font-size: 1.2rem;
+    }
+
+    ul{
+        gap: 1rem;
+    }
+
+    .logon .linko{
+        font-size: 1.5rem;
+    }
+
+    .navbar-nav{
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 576px){
+    a{
+        font-size: 1rem;
+    }
+
+    ul{
+        gap: 0.75rem;
+    }
+
+    .logon .linko{
+        font-size: 1.3rem;
+    }
+
+    .nav-item{
+        text-align: center;
+    }
+}
+
+@media (max-width: 400px){
+    a{
+        font-size: 0.9rem;
+    }
+
+    .logon .linko{
+        font-size: 1.1rem;
+    }
+}
+
+/* 
+@media (min-width: 768px){
+   
+} */

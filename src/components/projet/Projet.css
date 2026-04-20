@@ -1,0 +1,327 @@
+
+  .projet{
+    width: 100%;
+    background-image:linear-gradient(360deg,black,rgba(0,0,0,0.8),black), url('projet.jpg');
+    color: aliceblue;
+  }
+
+  .projet-title{
+      text-align: center;
+      color: aqua;
+  }
+
+  .projet-list{
+      display: grid;
+      grid-template-columns: repeat(3,3fr);
+      grid-gap: 2rem;
+      justify-content: center;
+      padding: 2rem 5rem;
+  }
+
+.projet-list .card{
+    height: 25rem;
+    width: 100%;
+    overflow: hidden;
+    background: linear-gradient(145deg, #111120, #111a31);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .projet-list .card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 210, 255, 0.2);
+  }
+
+  .projet-list .card .photo{
+    height:25rem;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .projet-list .card .photo img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .projet-list .card .photo img:hover{
+    
+  }
+
+.projet-list .card .content{
+   display: flex;
+   flex-direction: column;
+   height: 100%;
+  }
+
+  .projet-list .card .content h3{
+   font-size:1.2rem;
+   color: #00d2ff;
+   margin-bottom: 0.5rem;
+  }
+
+  .projet-list .card .content p{
+   flex: 1;
+   color: #b8c5d6;
+   font-size: 0.95rem;
+   line-height: 1.5;
+  }
+
+  .projet-list .card .content .content-bouton{
+   display: flex;
+   justify-content: space-between;
+   margin-top: 0.5rem;
+   padding: 0 2rem;
+  }
+
+.projet-list .card .content .content-bouton button{
+     width: 8rem;
+     padding: 0.5rem 1rem;
+     background: linear-gradient(145deg, #00d2ff, #0099cc);
+     border: none;
+     border-radius: 6px;
+     color: #1a1a2e;
+     font-weight: 600;
+     cursor: pointer;
+     transition: all 0.3s ease;
+   }
+
+.projet-list .card .content .content-bouton button:hover{
+      background: linear-gradient(145deg, #00e5ff, #00b8ea);
+      transform: scale(1.05);
+    }
+
+  .projet-list .card .content .content-bouton a{
+      width: 8rem;
+      padding: 0.5rem 1rem;
+      background: linear-gradient(145deg, #00d2ff, #0099cc);
+      border: none;
+      border-radius: 6px;
+      color: #1a1a2e;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+  .projet-list .card .content .content-bouton a:hover{
+      background: linear-gradient(145deg, #00e5ff, #00b8ea);
+      transform: scale(1.05);
+    }
+
+
+  .cart{
+      width: 20rem;
+      height: 25rem;
+      background: rgba(0,0,0,0.5);
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      display: flex;
+      flex-direction: column;
+  }
+
+  .card-img{
+    width: 20rem;
+    height: 15rem;
+      overflow: hidden;
+      flex-shrink: 0; /* Empêche de rétrécir */
+  }
+
+  .card-img img{
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  .card-content{
+      /* background-color: rgba(0, 0, 0, 0.7); Fond semi-transparent si tu veux */
+      color: #fff;
+      padding: 0.8rem;
+      margin-top: auto; /* Fait coller le contenu en bas du card */
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+  }
+
+
+  .card-content h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: bold;
+  }
+
+  .card-content .d-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .card-content a {
+    color: #00bfff;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .card-content a:hover {
+    text-decoration: underline;
+  }
+
+  .link{
+    display: flex;
+    font-size: 1rem;
+    /* gap: 1rem; */
+    justify-content: space-between;
+  }
+
+
+
+@media (max-width:1020px){
+  .projet-title{
+     font-size: 200%; 
+  }
+
+  .projet-list{
+      grid-template-columns: repeat(2,1fr);
+      grid-gap: 1.5rem;
+      padding: 2rem 3rem;
+  }
+
+  .cart{
+      width: 100%;
+      height: 22rem;
+  }
+
+  .card-img{
+    width: 100%;
+    height: 12rem;
+  }
+
+  .projet-list .card .photo{
+    height: 15rem;
+  }
+
+  .projet-list .card .photo img{
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 800px){
+  .projet-list{
+    grid-template-columns: repeat(2,1fr);
+    grid-gap: 1rem;
+    padding: 1.5rem 2rem;
+  }
+
+  .cart{
+      width: 100%;
+      height: 20rem;
+  }
+
+  .card-img{
+    width: 100%;
+    height: 10rem;
+  }
+
+  .link{
+    font-size: .8rem;
+    flex-direction: column-reverse;
+  }
+
+  .link a{
+    font-size: 120%;
+  }
+
+  .card-content h3, .card-content p{
+    font-size: 90%;
+    top: 0;
+  }
+
+  .projet-list .card{
+    height: auto;
+    min-height: 18rem;
+  }
+
+  .projet-list .card .photo{
+    height: 12rem;
+  }
+
+  .projet-list .card .content h3{
+    font-size: 1rem;
+  }
+
+  .projet-list .card .content p{
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 600px){
+  .projet-list{
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+
+  .cart{
+      width: 100%;
+      height: 18rem;
+  }
+
+  .card-img{
+    width: 100%;
+    height: 10rem;
+  }
+
+  .projet-list .card{
+    height: auto;
+    min-height: 16rem;
+  }
+
+  .projet-list .card .photo{
+    height: 10rem;
+  }
+
+  .projet-list .card .content .content-bouton{
+    padding: 0 1rem;
+  }
+
+  .projet-list .card .content .content-bouton button, 
+  .projet-list .card .content .content-bouton a{
+    width: 6rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 400px){
+  .projet-list{
+    padding: 0.75rem;
+    gap: 1rem;
+  }
+
+  .cart{
+      height: 16rem;
+  }
+
+  .card-img{
+    height: 8rem;
+  }
+
+  .projet-list .card .photo{
+    height: 8rem;
+  }
+
+  .projet-title{
+    font-size: 1.5rem;
+  }
+
+  .projet-list .card .content .content-bouton button, 
+  .projet-list .card .content .content-bouton a{
+    width: 5rem;
+    font-size: 0.7rem;
+    padding: 0.4rem 0.6rem;
+  }
+}
